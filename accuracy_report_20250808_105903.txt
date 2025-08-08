@@ -1,0 +1,31 @@
+
+🎯 ACCURACY REPORT
+==================================================
+📊 Overall Statistics:
+   • Success Rate: 100.0% (3/3 tests)
+   • Average Accuracy Score: 0.52/1.0 (52.4%)
+   • Average Response Time: 0.9 seconds
+
+📈 Score Distribution:
+   • Excellent (>0.8): 1 tests
+   • Good (0.6-0.8): 1 tests
+   • Poor (<0.6): 1 tests
+
+⚡ Performance:
+   • Fastest Response: 0.9s
+   • Slowest Response: 0.9s
+
+📋 DETAILED RESULTS:
+==================================================
+✅ Score: 0.00 | 0.9s
+❓ Q: What is the deductible for medical coverage?
+💬 A: Information not available in the provided document...
+------------------------------
+✅ Score: 0.84 | 0.9s
+❓ Q: Does the policy cover dental treatment?
+💬 A: Yes, the policy covers Out patient dental treatment. Dental Treatment means a treatment carried out by a dental practitioner including examinations, f...
+------------------------------
+✅ Score: 0.73 | 0.9s
+❓ Q: What are the exclusions in this policy?
+💬 A: The Company shall not be liable to make any payment by the Policy, in respect of any expenses incurred in connection with or in respect of: 4.1. (Furt...
+------------------------------
